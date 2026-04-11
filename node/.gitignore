@@ -1,0 +1,9 @@
+node_modules/
+dist/
+
+# Runtime data — shadow recordings, idempotency state, parity snapshots
+# These are generated at runtime and must never be committed
+data/
+
+# PM2 log files
+logs/
